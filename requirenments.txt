@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+geopandas
+shapely
+folium
+joblib
+matplotlib
+pyogrio

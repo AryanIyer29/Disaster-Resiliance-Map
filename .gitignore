@@ -1,0 +1,19 @@
+# Ignore cache
+cache/
+
+# Ignore all data (large datasets)
+data/
+
+# Ignore trained models
+models/
+
+# Ignore generated outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+.DS_Store
