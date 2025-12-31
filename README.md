@@ -110,3 +110,5 @@ Time-series forecasting
 
 Aryan Iyer
 Computer Science | Cybersecurity | Machine Learning
+## 🌍 Disaster Risk Map
+![Risk Map]("C:\Users\aryan\Pictures\Screenshots\Screenshot 2025-12-29 134427.png")
